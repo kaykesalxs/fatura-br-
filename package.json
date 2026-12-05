@@ -1,0 +1,49 @@
+{
+  "name": "fatura-br",
+  "version": "0.1.0",
+  "description": "Lê faturas de cartão de crédito de bancos brasileiros (PDF) e devolve os lançamentos estruturados. Roda no navegador e no Node, sem IA e sem servidor.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./pdf": {
+      "types": "./dist/pdf.d.ts",
+      "import": "./dist/pdf.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "fatura",
+    "cartao-de-credito",
+    "nubank",
+    "pdf",
+    "brasil",
+    "financas",
+    "parser"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "pdfjs-dist": ">=4"
+  },
+  "peerDependenciesMeta": {
+    "pdfjs-dist": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "pdfjs-dist": "^6.5.438",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
