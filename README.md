@@ -1,5 +1,7 @@
 # fatura-br
 
+[![testes](https://github.com/kaykesalxs/fatura-br-/actions/workflows/testes.yml/badge.svg)](https://github.com/kaykesalxs/fatura-br-/actions/workflows/testes.yml)
+
 Lê faturas de cartão de crédito de bancos brasileiros em PDF e devolve os lançamentos prontos para usar: data, descrição, valor, parcela e final do cartão.
 
 - **Sem IA e sem servidor:** tudo roda no navegador ou no Node, e a fatura não sai do aparelho.
